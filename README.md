@@ -17,11 +17,6 @@ Connect a supported controller and try changing its response curve.
 > In [Discord](https://discord.com/app), choose **Add Friend** and enter **`titancsa`**. Mention **Curve-Controller** and ask for the full **Interceptor Gamepad & Controller** driver. Purchase details are sent privately.
 <!-- full-version-contact:end -->
 
-The matching Interceptor-Gamepad-Controller demo driver source is available; see
-[driver/README.md](driver/README.md) for build instructions and separate
-evaluation-source terms. Those terms apply to Titan-authored driver code. Third-party
-source licenses and existing application/SDK licenses remain applicable. Full/commercial
-implementation and private signing or activation material are excluded.
 
 Change how your **left stick, right stick, or both** respond on Windows, with
 instant presets, **distance-from-center response by default**, optional separate
@@ -152,7 +147,7 @@ compatibility with every device. [Validation scope](docs/VALIDATION.md).
 ## Driver demo and project status
 
 This is an **example of using Interceptor Gamepad & Controller and its C++ SDK**.
-The app source is MIT licensed. Demo/evaluation driver source is documented in [driver/README.md](driver/README.md); its binaries have
+The app source is MIT licensed. The signed driver binaries retain
 [separate terms](DRIVER-BINARY-LICENSE.txt).
 
 The driver's demo allowance is shared across applications of that edition and

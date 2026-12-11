@@ -11,3 +11,4 @@ App/.build/
 *.sys
 *.pfx
 *.key
+/driver/
